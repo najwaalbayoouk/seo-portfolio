@@ -1,0 +1,21 @@
+# Najwa Abdullah Hamouda Al-Bayoouk — Personal Portfolio
+
+> Individual static portfolio website built for the Digital Content Management & SEO course at Al-Aqsa University (Student ID: 2320231489). Multimedia designer and developer (UI/UX, web, Android Java/Firebase, MySQL, Blender 3D, visual identity, infographics). Constructed with pure HTML5, CSS3, and vanilla JavaScript.
+
+## Profiles & Contact
+- Email: n421345646@gmail.com
+- GitHub: https://github.com/najwaalbayoouk
+- LinkedIn: https://www.linkedin.com/in/eng-najwa-albayoouk-a31781380
+- Instagram: https://instagram.com/najwaalbayoouk
+- Previous Creative Portfolio: https://najwaalbayoouk-portfolio.netlify.app/
+
+## Key Pages
+- [Home](https://najwaalbayoouk.github.io/seo-portfolio/): Overview of Najwa Al-Bayoouk, highlights (3+ years, 19+ projects, 25 clients), featured work, and blog notes.
+- [About](https://najwaalbayoouk.github.io/seo-portfolio/about.html): Background, Al-Aqsa University affiliation, services, skills, and Khibra Client Communication Skills certificate (August 2026).
+- [Projects](https://najwaalbayoouk.github.io/seo-portfolio/projects.html): Curated gallery of 32 real images across MiniSocialMedia (GitHub), VibeMove app & MySQL 8.0 database, logos (Amira, Modern Media, Najwa, Naba Al-Ibdaa, Official Apparel), Blender 3D renders, graphic designs, and Khan Younis Municipality infographics.
+- [FAQ](https://najwaalbayoouk.github.io/seo-portfolio/faq.html): Direct answers about the site stack, real projects, and SEO/AEO/GEO implementation.
+- [Documentation](https://najwaalbayoouk.github.io/seo-portfolio/docs.html): Technical file map, JSON-LD schema overview, alt-vs-no-alt demonstration, deployment notes, and AI disclosure.
+
+## Blog Articles
+- [SEO Basics Every Student Site Needs](https://najwaalbayoouk.github.io/seo-portfolio/blog/seo-basics-for-beginners.html): Practical guide covering unique titles, meta descriptions, heading hierarchy, canonical tags, and descriptive alt text.
+- [AEO vs. GEO: What Changes After Classic SEO?](https://najwaalbayoouk.github.io/seo-portfolio/blog/aeo-vs-geo-explained.html): Comparison of Search, Answer, and Generative Engine Optimization with concrete examples from this site.

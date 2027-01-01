@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://najwaalbayoouk.github.io/seo-portfolio/sitemap.xml

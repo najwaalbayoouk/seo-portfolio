@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation | Architecture, SEO Checklist & Alt Demo</title>
+  <meta name="description" content="Technical documentation for Najwa Al-Bayoouk's portfolio explaining the file structure, schema types, alt-vs-no-alt demo, deployment steps, and AI-use note.">
+  <meta name="keywords" content="SEO project documentation, alt vs no-alt demo, JSON-LD schema list, GitHub Pages deployment, AI disclosure note">
+  <meta name="author" content="Najwa Abdullah Hamouda Al-Bayoouk">
+  <link rel="canonical" href="https://najwaalbayoouk.github.io/seo-portfolio/docs.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Documentation | Architecture, SEO Checklist & Alt Demo">
+  <meta property="og:description" content="Technical documentation for Najwa Al-Bayoouk's portfolio explaining the file structure, schema types, alt-vs-no-alt demo, deployment steps, and AI-use note.">
+  <meta property="og:url" content="https://najwaalbayoouk.github.io/seo-portfolio/docs.html">
+  <meta property="og:site_name" content="Najwa Al-Bayoouk Portfolio">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Documentation | Architecture, SEO Checklist & Alt Demo">
+  <meta name="twitter:description" content="Technical documentation for Najwa Al-Bayoouk's portfolio explaining the file structure, schema types, alt-vs-no-alt demo, deployment steps, and AI-use note.">
+
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Technical Documentation — Najwa Al-Bayoouk SEO Portfolio",
+  "author": {
+    "@type": "Person",
+    "name": "Najwa Abdullah Hamouda Al-Bayoouk"
+  },
+  "datePublished": "2027-01-01",
+  "mainEntityOfPage": "https://najwaalbayoouk.github.io/seo-portfolio/docs.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://najwaalbayoouk.github.io/seo-portfolio/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Documentation",
+      "item": "https://najwaalbayoouk.github.io/seo-portfolio/docs.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Najwa <span>Al-Bayoouk</span></a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="docs.html" aria-current="page">Docs</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <nav class="container breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li aria-current="page">Documentation</li>
+    </ol>
+  </nav>
+  <main id="main-content" class="container">
+    <section class="page-intro">
+      <h1>Project documentation</h1>
+      <p>How this website is organized, which SEO, AEO, and GEO techniques are implemented, and how to run or deploy it.</p>
+    </section>
+
+    <section class="section">
+      <h2>1. Technical structure &amp; schema map</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>File</th>
+              <th>Purpose</th>
+              <th>JSON-LD Schema</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>index.html</code></td>
+              <td>Home page and real highlights</td>
+              <td><code>WebSite</code>, <code>Person</code></td>
+            </tr>
+            <tr>
+              <td><code>about.html</code></td>
+              <td>Bio, skills &amp; Khibra certificate</td>
+              <td><code>Person</code>, <code>BreadcrumbList</code></td>
+            </tr>
+            <tr>
+              <td><code>projects.html</code></td>
+              <td>Full gallery of 32 real project images</td>
+              <td><code>CollectionPage</code>, <code>ItemList</code>, <code>BreadcrumbList</code></td>
+            </tr>
+            <tr>
+              <td><code>blog/index.html</code></td>
+              <td>Blog index page</td>
+              <td><code>Blog</code>, <code>BreadcrumbList</code></td>
+            </tr>
+            <tr>
+              <td><code>blog/*.html</code></td>
+              <td>Two original SEO, AEO, and GEO articles</td>
+              <td><code>BlogPosting</code>, <code>BreadcrumbList</code></td>
+            </tr>
+            <tr>
+              <td><code>faq.html</code></td>
+              <td>Accessible FAQ accordion</td>
+              <td><code>FAQPage</code>, <code>BreadcrumbList</code></td>
+            </tr>
+            <tr>
+              <td><code>contact.html</code></td>
+              <td>Validated static form &amp; live profile links</td>
+              <td><code>ContactPage</code>, <code>BreadcrumbList</code></td>
+            </tr>
+            <tr>
+              <td><code>docs.html</code></td>
+              <td>Documentation, alt demo &amp; AI note</td>
+              <td><code>TechArticle</code>, <code>BreadcrumbList</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Root discovery files: <a href="sitemap.xml">sitemap.xml</a>, <a href="robots.txt">robots.txt</a>, and <a href="llms.txt">llms.txt</a>.</p>
+    </section>
+
+    <section id="alt-demo" class="section">
+      <h2>2. Image accessibility demo: alt vs. missing alt</h2>
+      <p>As required by the course brief, the two cards below show the exact same SVG graphic—one with a descriptive <code>alt</code> attribute and one intentionally without an <code>alt</code> attribute.</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="demo-badge demo-good">With descriptive alt</span>
+          <img class="card-image" src="assets/alt-demo.svg" width="420" height="220" alt="Simple confirmation card graphic with a teal checkmark icon representing accessible, properly described image content">
+          <p><code>alt="Simple confirmation card graphic with a teal checkmark icon..."</code> — Screen readers announce what the image shows, and search engines understand its context.</p>
+        </div>
+        <div class="card">
+          <span class="demo-badge demo-missing">Missing alt (demo only)</span>
+          <img class="card-image" src="assets/alt-demo.svg" width="420" height="220">
+          <p><strong>No <code>alt</code> attribute</strong> — Added intentionally on this single demo image to illustrate why missing alt text hurts accessibility and image indexing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-2">
+      <div class="card">
+        <h2>3. How to run &amp; deploy</h2>
+        <p>No build step is needed. Open <code>index.html</code> locally or deploy the folder directly to GitHub Pages, Netlify, or Cloudflare Pages. All real portfolio photos in <code>assets/work/</code> are resized and JPEG-compressed (~2.3 MB total) with <code>loading="lazy"</code> for quick page loads.</p>
+        <p>After choosing your final host URL, update <code>https://najwaalbayoouk.github.io/seo-portfolio</code> in the canonical/OG/JSON-LD tags, <code>sitemap.xml</code>, <code>robots.txt</code>, and <code>llms.txt</code>.</p>
+      </div>
+      <div class="card">
+        <h2>4. Responsible AI disclosure</h2>
+        <p>In line with Section 10 of the course brief, AI assistance (Gemini) was used to help organize the page scaffolding, draft initial HTML/CSS/JS structure, verify metadata length and JSON-LD syntax, and cleanly reconstruct the MiniSocial login screen preview from my real device photo (which had a cracked screen protector). All identity details, contact links, GitHub repositories, logos, 3D Blender renders, infographics, certificate, and university coursework are genuinely mine, and the code is kept simple so I can explain and edit it live during the presentation.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p><strong>Najwa Abdullah Hamouda Al-Bayoouk</strong><br>Student ID: 2320231489 &middot; Al-Aqsa University</p>
+        <p>&copy; 2027 Najwa Al-Bayoouk. Built with plain HTML, CSS, and JavaScript.</p>
+      </div>
+      <div>
+        <ul class="footer-links" aria-label="Footer navigation and social links">
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+          <li><a href="https://github.com/najwaalbayoouk" rel="noopener noreferrer me">GitHub profile</a></li>
+          <li><a href="https://www.linkedin.com/in/eng-najwa-albayoouk-a31781380" rel="noopener noreferrer me">LinkedIn profile</a></li>
+          <li><a href="https://instagram.com/najwaalbayoouk" rel="noopener noreferrer me">Instagram profile</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
